@@ -1,0 +1,8 @@
+**/.git
+**/.parcel-cache
+**/dist
+**/node_modules
+**/.gitignore
+**/.dockerignore
+**/.htmlhintrc.json
+**/.stylelintrc.json
