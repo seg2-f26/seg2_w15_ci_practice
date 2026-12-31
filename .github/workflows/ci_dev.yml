@@ -16,9 +16,36 @@ jobs:
           npx parcel build "src/index.html" --dist-dir "dist" --public-url "/"
           npx htmlhint "src/*.html"
           npx stylelint "styles/*.css"
+  build_image_job:
+    runs-on: ubuntu-lastest
+    needs: "build_lint_job"
+    steps:
+      - name: Clone Repo
+        uses: actions/checkout@v7
+      - name: Build Docker Image
+        run: |
+          docker image build --no-cache -t "imranucp/seg2app:v01" .
+          docker image ls
 
-        
-      
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
   
 
   
